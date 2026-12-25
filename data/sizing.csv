@@ -1,0 +1,18 @@
+id,machine,zone,software,vcpu,ram_gb,disk_gb,store,group,basis
+M01,Update relay,DMZ-U,"OPNsense, Squid",2,4,40,main,v0.1,"OPNsense ""reasonable"" RAM and disk"
+M02,Bastion,DMZ-R,"AlmaLinux, Podman, Warpgate",2,4,200,main,v0.1,Estimate; disk set by recordings
+M03,Administration,L3-S,"Cockpit, gateway portal, deployer, chrony, Grype",2,4,80,main,v0.1,Estimate
+M04,File gate,DMZ-F,"ClamAV, YARA, portal",2,6,100,main,v0.2,"ClamAV asks for 3 to 4 GB, plus portal"
+M05,Inventory and repository,L3-S,"NetBox, Backup Tracker, Forgejo",4,8,200,main,v0.2,Estimate
+M06,Disk images,L3-S,UrBackup,2,2,1000,backup,v0.2,Estimate; disk set by images kept
+M07,Vulnerabilities,L3-S,Wazuh 5,4,8,100,main,v0.2,"Wazuh, 1 to 25 agents: 4 vCPU, 8 GB, 50 GB"
+M08,Log collector,Isolated,"AlmaLinux, syslog over TLS",1,2,50,main,v0.2,Estimate
+M09,MQTT cache,DMZ-D,Mosquitto,1,2,20,main,IT data option,Estimate
+M10,OT broker and control relay,L3-D,"Mosquitto, relay",2,2,20,main,IT data option,Estimate
+M11,Historian,DMZ-H,PostgreSQL or TimescaleDB,2,4,200,main,IT data option,Estimate
+M12,OT monitoring,L3-S,"Malcolm, ICSNPP, ACID",8,32,1000,main,Medium site,Malcolm minimum 8 cores and 24 GB; 32 GB recommended
+M13,Threat indicators,DMZ-U,"MISP, sorting engine",2,8,100,main,Medium site,Estimate
+M14,Network scan,L3-S,Greenbone,4,8,60,main,Medium site,Estimate
+M15,Identity,L3-S,Keycloak,2,2,20,main,Medium site,Estimate
+M16,Certification authority,L3-S,step-ca,1,2,20,main,Medium site,Estimate
+M17,OT directory,L3-S,Samba AD,2,4,60,main,Medium site,Estimate

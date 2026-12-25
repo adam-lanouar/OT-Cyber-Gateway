@@ -1,0 +1,35 @@
+module,function,candidate,license,site,status,release
+Remote access,Front firewall and intrusion prevention,"OPNsense 26.7, Suricata, physical box",BSD-2-Clause; GPL-2.0,All,Integrate,v0.1
+Remote access,Back firewall,"Linux nftables on AlmaLinux, physical box",GPL-2.0,All,Integrate,v0.1
+Remote access,VPN for vendors and maintenance,"IPsec IKEv2, strongSwan inside OPNsense",GPL-2.0-or-later,All,Integrate,v0.1
+Remote access,"Bastion, accounts, second factor, roles, recording",Warpgate 0.32,Apache-2.0,All,"Integrate, bench tests pending",v0.1
+Remote access,"Bastion, fallback",Apache Guacamole 1.6.0,Apache-2.0,All,Fallback only,-
+Remote access,"Gateway portal: VPN certificate, session rule on the back firewall, missing-recording alert",To be developed,Apache-2.0,All,Develop,v0.1
+Identity and PKI,VPN certificates,Internal authority of OPNsense,BSD-2-Clause,Small,Integrate,v0.1
+Identity and PKI,FIDO2 security keys,"Keycloak, linked to Warpgate",Apache-2.0,Medium,Option,v0.3
+Identity and PKI,Certification authority,step-ca,Apache-2.0,Medium,Option,v0.3
+Identity and PKI,OT directory,Samba AD,GPL-3.0-or-later,Medium,Evaluate,v0.3
+Infrastructure,Linux virtual machines and their administration,"AlmaLinux 10, Cockpit",Open source distribution; LGPL-2.1-or-later,All,Integrate,v0.1
+Infrastructure,"Virtualization, virtual network and VM backup",Proxmox VE 9.3,AGPL-3.0,All,Integrate,v0.1
+Infrastructure,Containers,Podman,Apache-2.0,All,Integrate,v0.1
+Infrastructure,Common time for logs,chrony,GPL-2.0,All,Integrate,v0.1
+Deployment,OTCG Deployer,"To be developed, based on Ansible",Apache-2.0; Ansible GPL-3.0-or-later,All,Develop,v0.1
+Updates,Update relay,Squid on a dedicated OPNsense VM,GPL-2.0-or-later,All,Integrate,v0.1
+Updates,Image check and software bill of materials,"Grype, Syft",Apache-2.0,All,Integrate,v0.1
+Updates,Vulnerabilities of gateway servers,"Wazuh 5, agents",GPL-2.0; AGPL-3.0 (engine),All,Integrate,v0.2
+Updates,"Network scan, never on controllers",Greenbone Community Edition,GPL; AGPL,Medium,Option,v0.3
+File gate,Malware scanning,"ClamAV, YARA, file hashes",GPL-2.0; BSD-3-Clause,All,Integrate,v0.2
+File gate,"File gate portal: quarantine, two-person release",To be developed,Apache-2.0,All,Develop,v0.2
+File gate,USB blocking,"USBGuard on Linux, Windows policies",GPL-2.0-or-later,All,Integrate,v0.2
+File gate,Optical diode and file transfer,"OSDD hardware, Eurydice 1.8, lidi 2.1",To be checked; AGPL-3.0; LGPL-3.0,High security,Option,v0.3
+OT data,MQTT brokers,Eclipse Mosquitto,EPL-2.0,If IT needs data,Option,v0.2
+OT data,Control relay,To be developed,Apache-2.0,If IT needs data,Develop,v0.2
+OT data,Long-term storage,"PostgreSQL, or TimescaleDB Apache 2 edition",PostgreSQL; Apache-2.0,If IT needs data,Option,v0.2
+Backup,"Versioned repository, manual deposit",Forgejo with Git LFS,GPL-3.0-or-later; MIT,All,Integrate,v0.2
+Backup,Inventory,NetBox,Apache-2.0,All,Integrate,v0.2
+Backup,"OT Backup Tracker, NetBox plugin",To be developed,Apache-2.0,All,Develop,v0.2
+Backup,HMI and SCADA disk images,UrBackup,AGPL-3.0-or-later,All,Integrate,v0.2
+Detection,OT monitoring,"Malcolm 26.12, ICSNPP, ACID",Several open licenses,Medium,Option,v0.3
+Detection,Threat indicators,MISP,AGPL-3.0,Medium,Option,v0.3
+Detection,Indicator sorting engine,To be developed,Apache-2.0,Medium,Develop,v0.3
+Evidence,Evidence pack generator,To be developed,Apache-2.0,All,Develop,v0.1

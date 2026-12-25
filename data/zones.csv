@@ -1,0 +1,17 @@
+id,level,name,contents,provided_by,trust_note
+EXT,Outside,External,"Vendors, remote maintainers, update and threat-information sources",Third parties,Untrusted
+L5,5,Enterprise IT,"Directory services, ERP, corporate applications",Site,Untrusted for OT; no conduit to the gateway
+L4,4,Enterprise network,"Web, e-mail and DNS servers, integration service, client MQTT broker",Site,Untrusted for OT; the only enterprise level that reaches the DMZ
+DMZ-R,3.5,"DMZ, remote access","Jump server (bastion), recorded sessions",Gateway,"Between the two firewalls, no path to DMZ-D"
+DMZ-F,3.5,"DMZ, file gate","USB kiosk, scanning, quarantine, release store",Gateway,"Between the two firewalls, opens connections only to send logs and fetch updates"
+DMZ-D,3.5,"DMZ, data exchange",MQTT cache broker,Gateway,"Between the two firewalls, no path to DMZ-R"
+DMZ-H,3.5,"DMZ, historian mirror","Copy of the history, read-only API",Gateway,"Between the two firewalls, separate from the cache"
+DMZ-U,3.5,"DMZ, update relay","Web proxy with a domain allow list, time relay, threat indicators (medium sites)",Gateway,"Between the two firewalls, no connection accepted from EXT or L4"
+L3-S,3,OT security services,"Administration, inventory, backup, vulnerability agents; SIEM, directory and PKI on medium sites",Gateway,Behind the back firewall
+L3-D,3,OT data services,"Main OT broker, control relay, protocol connectors",Gateway,Behind the back firewall
+L3-O,3,Manufacturing operations,"MES, site historian, I/O servers, engineering workstations",Site,"Existing network, addresses unchanged"
+L2,2,Supervisory control,"SCADA servers and HMI, for example from Siemens, GE Vernova or ABB",Site,"Existing network, addresses unchanged"
+L1,1,Basic control,"PLC, RTU and DCS controllers",Site,"Existing network, never reached by a remote session"
+L0,0,Physical process,"Sensors, actuators and field devices",Site,"Wired to Level 1, no conduit to the gateway"
+SIS,Separate,Safety instrumented systems,Safety controllers,Site,"Out of scope, no conduit to the gateway"
+ADM,Separate,Administration network,"Management ports of the host and of both firewalls, one dedicated station",Gateway,"Most sensitive zone, no permanent route to the others"

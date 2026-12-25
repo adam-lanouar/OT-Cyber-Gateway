@@ -1,0 +1,44 @@
+id,initiator,target,purpose,protocol,filtered_by,main_control
+C01,EXT,DMZ-R,Remote access tunnel,"IKEv2/IPsec, UDP 500 and 4500",Front,Certificate and MFA
+C02,EXT,DMZ-R,"Bastion web session, inside the tunnel only",HTTPS 443,Front,"Named account, second factor, approval"
+C03,DMZ-R,L3-O,Session to one engineering or operations machine,"RDP 3389, VNC 5900 or SSH 22",Back,"Per-session rule, recorded, revocable"
+C04,DMZ-U,EXT,Threat indicator download,HTTPS 443,Front,"Allow-listed sources, outbound only"
+C05,DMZ-R,DMZ-F,File brought in during a remote session,HTTPS 443,Front,"Upload only, scanned and quarantined"
+C06,L4,DMZ-F,File submission from IT,HTTPS 443,Front,"Named account, upload only"
+C07,L3-S,DMZ-F,Pull of released files and signed updates,HTTPS 443,Both,Signature and hash checked before use
+C08,L3-O,L3-S,"Operators fetch released files, submit backups",HTTPS 443,Back,Named account
+C09,L2,L3-D,Measurements published by SCADA,MQTT over TLS 8883,Back,"Client certificate, publish only"
+C10,L3-D,L2,Reading of SCADA data,OPC UA 4840,Back,Read only
+C11,L3-D,DMZ-D,Validated copy pushed to the cache,MQTT over TLS 8883,Both,"Schema check, renaming, signature"
+C12,L4,DMZ-D,IT applications subscribe,MQTT over TLS 8883,Front,"One certificate per application, read only"
+C13,DMZ-H,DMZ-D,Historian collector subscribes,MQTT over TLS 8883,Front,"Dedicated certificate, read only"
+C14,L4,DMZ-H,History queries,HTTPS 443,Front,"Read-only API, one identity per application"
+C15,L3-D,L4,One-way file export through the optical diode,UDP over one-way fiber,Physical,No return path (high-security profile)
+C16,DMZ-R,L3-S,Security logs,Syslog over TLS 6514,Back,"Write only, mutual TLS"
+C17,DMZ-D,L3-S,Security logs,Syslog over TLS 6514,Back,"Write only, mutual TLS"
+C18,DMZ-F,L3-S,Security logs,Syslog over TLS 6514,Back,"Write only, mutual TLS"
+C19,DMZ-H,L3-S,Security logs,Syslog over TLS 6514,Back,"Write only, mutual TLS"
+C20,L3-D,L3-S,"Security logs, directory, certificates, time","Syslog TLS 6514, LDAPS 636, HTTPS 443, NTP 123",Back,Mutual TLS where supported
+C21,L3-O,L3-S,"Directory, certificates, time (medium sites)","Kerberos 88, LDAPS 636, SMB 445, HTTPS 443, NTP 123",Back,"OT forest only, no trust with IT"
+C22,L3-S,DMZ-R,"Administration, certificate status","SSH 22, HTTPS 443",Back,"Dedicated administration station, MFA"
+C23,L3-S,DMZ-D,Administration,SSH 22,Back,"Dedicated administration station, MFA"
+C24,L3-S,L3-D,Administration,SSH 22,Back,"Dedicated administration station, MFA"
+C25,L3-S,DMZ-H,Administration,SSH 22,Both,"Dedicated administration station, MFA"
+C26,L2,L3-S,Passive copy of Level 2 traffic,SPAN port or network TAP,Passive,"Receive only, no address on the sensor port"
+C27,DMZ-U,EXT,"Security updates, malware signatures, time","HTTPS 443, NTP 123",Front,"Domain allow list, outbound only"
+C28,L3-S,DMZ-U,"Updates, time, indicators and administration","Proxy TCP 3128, NTP 123, HTTPS 443, SSH 22",Both,Named servers only
+C29,DMZ-R,DMZ-U,Updates and time for the bastion,"Proxy TCP 3128, NTP 123",Front,Named servers only
+C30,DMZ-F,DMZ-U,"Updates, malware signatures and time","Proxy TCP 3128, NTP 123",Front,Named servers only
+C31,DMZ-D,DMZ-U,Updates and time for the cache,"Proxy TCP 3128, NTP 123",Front,Named servers only
+C32,DMZ-H,DMZ-U,Updates and time for the historian,"Proxy TCP 3128, NTP 123",Front,Named servers only
+C33,L3-D,DMZ-U,Updates and time for OT data servers,"Proxy TCP 3128, NTP 123",Both,Named servers only
+C34,DMZ-R,L2,Session to one SCADA server or HMI,RDP 3389 or VNC 5900,Back,"Approved per session, recorded, revocable"
+C35,L3-O,L2,Engineering and operations,Vendor protocols,Site,Existing site rules
+C36,L3-O,L1,Controller programming,Vendor protocols,Site,"Maintenance window, key switch where present"
+C37,L2,L1,Supervision and control,"Vendor protocols, Modbus TCP, OPC UA",Site,Existing site rules
+C38,L1,L0,Inputs and outputs,Wiring or field bus,Site,No IP conduit
+C39,L2,L3-S,"Disk images, directory, certificates, time","HTTPS 443, LDAPS 636, NTP 123, UrBackup",Back,Named machines only
+C40,L3-D,L1,"Reading of controllers, only without SCADA",Modbus TCP 502 or OPC UA 4840,Back,"Option, read function codes only"
+C41,L1,L3-S,Passive copy of Level 1 traffic,SPAN port or network TAP,Passive,"Receive only, no address on the sensor port"
+C42,L5,L4,Corporate applications,Client protocols,Site,Managed by the client IT team
+C43,ADM,DMZ-U,Updates of the host and of the back firewall,Proxy TCP 3128,Both,"Closed by default, opened during an update window"

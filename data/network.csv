@@ -1,0 +1,12 @@
+vlan,zone,example_subnet,gateway,bridge,machines
+110,DMZ-R,10.35.110.0/24,Front firewall,vmbr1,Bastion
+120,DMZ-F,10.35.120.0/24,Front firewall,vmbr1,File gate
+130,DMZ-D,10.35.130.0/24,Front firewall,vmbr1,MQTT cache
+140,DMZ-H,10.35.140.0/24,Front firewall,vmbr1,Historian
+150,DMZ-U,10.35.150.0/24,Front firewall,vmbr1,Update relay
+310,L3-S,10.30.10.0/24,Back firewall,vmbr2,"Administration, inventory, disk images, vulnerabilities"
+320,L3-D,10.30.20.0/24,Back firewall,vmbr2,OT broker and control relay
+330,Log collector (v0.2),10.30.30.0/24,Back firewall,vmbr2,Log collector
+None,ADM,10.90.0.0/24,None,vmbr0,No virtual machine; host management address only
+None,Firewall link,10.99.0.0/30,Both firewalls,Cable,None
+None,"L3-O, L2, L1","Existing, unchanged",Existing,Cable,None

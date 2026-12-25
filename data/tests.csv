@@ -1,0 +1,37 @@
+id,requirements,procedure,expected_result,release
+T-01,R-01,Send an undeclared flow between each pair of zones.,"Blocked and logged with source, target and port.",v0.1
+T-02,R-02,"Apply an allow-all rule on one firewall, then on the other.",The second firewall still blocks undeclared flows.,v0.1
+T-03,R-03,"Try to reach every Level 3, 2 and 1 zone from EXT and L4.",No connection succeeds.,v0.1
+T-04,R-04,Power off the gateway while the simulated process runs.,Remote access stops and local control continues.,v0.1
+T-05,R-05,Trigger island mode.,IT and external flows stop and local control continues.,v0.1
+T-06,"R-06, R-07","Try to open RDP to an HMI without the bastion, then through the bastion with a password only.",Both attempts fail and raise an alert.,v0.1
+T-07,R-08,"Use an approved access after its end date, then toward another host, then without approval.",All three are refused.,v0.1
+T-08,R-09,Cut an active vendor session.,The session closes and cannot be reopened without a new approval.,v0.1
+T-09,R-10,Alter one byte of a stored recording.,Hash verification fails and the change is reported.,v0.1
+T-10,R-11,Capture the key exchange between two compatible ends.,The negotiated proposal shows a hybrid exchange with ML-KEM.,v0.1
+T-11,"R-12, R-13","Let a certificate expire, then stop the identity service.",Alerts are raised and local control and break-glass access still work.,v0.1
+T-12,R-14,Log on to an OT station with an IT account.,Refused.,v0.3
+T-13,R-15,"Plug in a USB storage key, then an approved license dongle.",The key is blocked and the dongle works.,v0.2
+T-14,R-16,Submit the EICAR test file by USB kiosk and by IT upload.,"Detected, quarantined and never released.",v0.2
+T-15,R-17,Submit a controller project whose hash differs from the declared one.,"Release is refused, even with two approvals.",v0.2
+T-16,"R-18, R-20","From IT, connect to the main broker, then publish to the cache.",Both are refused and logged.,v0.2
+T-17,R-19,Publish an out-of-range value and an unknown field in L3-D.,The relay rejects both and raises an alert.,v0.2
+T-18,R-21,Modify a stored message in the cache.,The subscriber detects an invalid signature.,v0.2
+T-19,R-22,Connect one subscriber that never reads its queue.,Its quota is reached and other subscribers are not affected.,v0.2
+T-20,R-23,Send traffic from the receiving side of the diode.,No packet reaches the sending side.,v0.3
+T-21,"R-24, R-25",Mark a backup as done without depositing a file.,The status does not change.,v0.2
+T-22,R-26,"Let a monthly backup pass its due date by 3, then 7 days.","The site owner, then the SIEM, are notified.",v0.2
+T-23,R-27,Restore an HMI or controller project from the offline copy on the bench.,The restored version matches the approved hash.,v0.2
+T-24,R-28,Capture all traffic emitted by the sensor on its observation port.,No packet is sent.,v0.3
+T-25,R-29,Replay a controller download on the bench.,An alert names the matching ATT&CK for ICS technique.,v0.3
+T-26,R-30,Add the address of an OT controller to a threat feed.,An alert is raised inside OT and no internal flow is cut.,v0.3
+T-27,"R-31, R-32",Export the evidence pack after a full test run.,"Each v0.1 requirement has dated evidence, the baseline and the SBOM.",v0.1
+T-28,R-10,"Make the recording fail to start, then open a session.",An alert names the session within one minute.,v0.1
+T-29,R-33,"Deploy twice from the same release, then from an archive with one byte altered.",The second run reports no change and the altered archive is refused.,v0.1
+T-30,R-34,"From a server in L3-S, request a domain outside the allow list. From an HMI, request any domain.",Both are refused and logged.,v0.1
+T-31,R-35,"Install a package with a known vulnerability on a server, and capture traffic toward the existing OT network for one day.",The package is reported and no scan reaches the existing OT network.,v0.2
+T-32,R-36,Offer a package and a container image whose signature or hash is wrong.,Both are refused and an alert is raised.,v0.1
+T-33,R-37,"From the bastion, try to open a session to a controller, then to a safety system.",Both are refused and logged.,v0.1
+T-34,R-38,"From a virtual machine of the host, try to change a rule of the back firewall, then to open an undeclared session rule.",Both are refused and logged.,v0.1
+T-35,R-39,"Compare the VLAN of each virtual machine with the network plan, then send a frame with another VLAN tag from one of them.",The list matches the plan and the frame is dropped.,v0.1
+T-36,R-40,"From one machine in each zone, try to reach the management addresses of the host and of both firewalls.",No connection succeeds.,v0.1

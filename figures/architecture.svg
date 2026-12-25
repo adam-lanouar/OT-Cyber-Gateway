@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" role="img" aria-label="OT Cyber Gateway zones on the Purdue levels" font-family="Inter, Arial, sans-serif">
+<title>OT Cyber Gateway zones on the Purdue levels</title><rect width="900" height="860" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4d5b6a"/></marker></defs>
+<rect x="12" y="12" width="876" height="60" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="40.0" font-size="14" font-weight="700" fill="#1d2733">Level 5</text><text x="24" y="57.0" font-size="11" fill="#4d5b6a">Enterprise IT</text>
+<rect x="158" y="20" width="440" height="44" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="378.0" y="39.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L5 Enterprise IT</text>
+<text x="378.0" y="56.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Directory, ERP, corporate applications</text>
+<rect x="12" y="84" width="876" height="60" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="112.0" font-size="14" font-weight="700" fill="#1d2733">Level 4</text><text x="24" y="129.0" font-size="11" fill="#4d5b6a">Enterprise network</text>
+<rect x="158" y="92" width="440" height="44" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="378.0" y="111.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L4 Enterprise network</text>
+<text x="378.0" y="128.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Web, e-mail, DNS, client MQTT broker</text>
+<rect x="618" y="20" width="254" height="116" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="745.0" y="75.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">EXT External</text>
+<text x="745.0" y="92.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Vendors, maintainers, update sources</text>
+<path d="M378 64V90" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M378 136V160" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M745 136V160" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="12" y="162" width="876" height="40" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="450.0" y="187.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Front firewall: physical box, VPN, intrusion prevention</text>
+<rect x="12" y="226" width="876" height="92" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="270.0" font-size="14" font-weight="700" fill="#1d2733">Level 3.5</text><text x="24" y="287.0" font-size="11" fill="#4d5b6a">DMZ</text>
+<rect x="158" y="242" width="138" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="227.0" y="269.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">DMZ-R</text>
+<text x="227.0" y="286.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Jump server</text>
+<path d="M227 202V240" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M227 302V340" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="304" y="242" width="138" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="373.0" y="269.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">DMZ-F</text>
+<text x="373.0" y="286.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">File gate</text>
+<path d="M373 202V240" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M373 342V304" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="450" y="242" width="138" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="519.0" y="269.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">DMZ-D</text>
+<text x="519.0" y="286.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">MQTT cache</text>
+<path d="M519 202V240" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M519 342V304" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="596" y="242" width="138" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="665.0" y="269.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">DMZ-H</text>
+<text x="665.0" y="286.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Historian mirror</text>
+<path d="M665 202V240" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M665 342V304" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="742" y="242" width="138" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="811.0" y="269.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">DMZ-U</text>
+<text x="811.0" y="286.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Update relay</text>
+<path d="M811 242V204" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M811 342V304" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="12" y="342" width="876" height="40" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="450.0" y="367.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Back firewall: physical box, different technology, declared flows only</text>
+<rect x="12" y="406" width="876" height="92" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="450.0" font-size="14" font-weight="700" fill="#1d2733">Level 3</text><text x="24" y="467.0" font-size="11" fill="#4d5b6a">Operations</text>
+<rect x="158" y="422" width="232" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="274.0" y="449.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L3-S OT security services</text>
+<text x="274.0" y="466.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Administration, inventory, backup</text>
+<rect x="403" y="422" width="232" height="60" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="519.0" y="449.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L3-D OT data services</text>
+<text x="519.0" y="466.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Main broker, control relay</text>
+<rect x="648" y="422" width="232" height="60" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="764.0" y="449.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L3-O Operations</text>
+<text x="764.0" y="466.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">MES, historian, engineering</text>
+<path d="M274 422V384" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M519 422V384" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M764 384V420" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="12" y="522" width="876" height="76" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="558.0" font-size="14" font-weight="700" fill="#1d2733">Level 2</text><text x="24" y="575.0" font-size="11" fill="#4d5b6a">Supervisory control</text>
+<rect x="158" y="532" width="722" height="56" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="519.0" y="565.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L2 SCADA servers and HMI</text>
+<path d="M274 530V484" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M519 530V484" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M764 482V530" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="12" y="622" width="876" height="76" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="658.0" font-size="14" font-weight="700" fill="#1d2733">Level 1</text><text x="24" y="675.0" font-size="11" fill="#4d5b6a">Basic control</text>
+<rect x="158" y="632" width="540" height="56" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="428.0" y="657.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L1 Controllers</text>
+<text x="428.0" y="674.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">PLC, RTU, DCS</text>
+<path d="M428 588V630" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="12" y="708" width="876" height="76" rx="8" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="24" y="744.0" font-size="14" font-weight="700" fill="#1d2733">Level 0</text><text x="24" y="761.0" font-size="11" fill="#4d5b6a">Physical process</text>
+<rect x="158" y="718" width="540" height="56" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="428.0" y="751.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">L0 Sensors and actuators</text>
+<path d="M428 688V716" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="718" y="632" width="162" height="142" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="799.0" y="700.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">SIS</text>
+<text x="799.0" y="717.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Safety, kept separate</text>
+<text x="14" y="812" font-size="11.5" fill="#4d5b6a" text-anchor="start">Green: added by the gateway.  Violet: firewalls.  Gray: existing site.  Arrows show who opens the connection.</text>
+<text x="14" y="832" font-size="11.5" fill="#4d5b6a" text-anchor="start">The gateway changes no address at Levels 0 to 3. No remote session reaches Level 1, and no conduit reaches the SIS.</text>
+</svg>

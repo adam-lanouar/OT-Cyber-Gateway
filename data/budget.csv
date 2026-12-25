@@ -1,0 +1,8 @@
+item,low_usd,high_usd,basis
+"Host server, refurbished: 16 cores, 64 GB, four 960 GB SSDs",1750,2050,"One U.S. reseller, October 30, 2026"
+"Front firewall box: fanless, five ports needed (six-port model), 8 GB",360,500,"Retail listings, October to December 2026"
+"Back firewall box: fanless, four ports, 8 GB",360,500,"Retail listings, October to December 2026"
+Managed switch for the administration network,100,250,Allowance
+Separate backup disk and two offline disks,300,600,Allowance
+Battery backup (UPS),200,400,Allowance
+"USB kiosk, reused PC or small PC",0,300,"Allowance, needed from v0.2"

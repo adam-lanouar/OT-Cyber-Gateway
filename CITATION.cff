@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "OT Cyber Gateway: an open security gateway design for existing industrial networks"
+type: dataset
+version: 0.1.0
+license: CC-BY-4.0
+authors:
+  - family-names: LANOUAR
+    given-names: Adam
+keywords:
+  - operational technology
+  - industrial control systems
+  - cybersecurity
+  - IEC 62443
+  - secure remote access
+  - critical infrastructure

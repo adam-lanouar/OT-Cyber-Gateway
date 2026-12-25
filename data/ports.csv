@@ -1,0 +1,15 @@
+device,port,connected_to,carries
+Front firewall,1,Internet,External network
+Front firewall,2,Level 4 switch,Enterprise network
+Front firewall,3,Host port 1,"VLAN 110, 120, 130, 140, 150"
+Front firewall,4,Back firewall port 1,Firewall link
+Front firewall,5,Administration switch,ADM
+Back firewall,1,Front firewall port 4,Firewall link
+Back firewall,2,Host port 2,"VLAN 310, 320, 330"
+Back firewall,3,Existing OT switch,Existing OT network
+Back firewall,4,Administration switch,ADM
+Host,1,Front firewall port 3,"Bridge vmbr1, no host address"
+Host,2,Back firewall port 2,"Bridge vmbr2, no host address"
+Host,3,Administration switch,"Bridge vmbr0, host management"
+Host,"Remote management card, if present",Administration switch,ADM
+Administration station,1,Administration switch,ADM

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" role="img" aria-label="Physical and virtual network of a small site" font-family="Inter, Arial, sans-serif">
+<title>Physical and virtual network of a small site</title><rect width="900" height="800" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4d5b6a"/></marker></defs>
+<rect x="14" y="24" width="140" height="50" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="84.0" y="54.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Internet</text>
+<rect x="14" y="104" width="140" height="50" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="84.0" y="126.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Level 4</text>
+<text x="84.0" y="143.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Enterprise network</text>
+<rect x="230" y="24" width="180" height="130" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="320.0" y="86.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Front firewall</text>
+<text x="320.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Routes the DMZ</text>
+<rect x="500" y="24" width="180" height="130" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="590.0" y="86.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Back firewall</text>
+<text x="590.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Routes Level 3</text>
+<rect x="746" y="24" width="140" height="130" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="816.0" y="86.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Existing OT</text>
+<text x="816.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Addresses unchanged</text>
+<path d="M154 49H228" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M154 129H228" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M410 89H498" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M680 89H744" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="222" y="42" font-size="11.5" fill="#4d5b6a" text-anchor="middle">1</text>
+<text x="222" y="122" font-size="11.5" fill="#4d5b6a" text-anchor="middle">2</text>
+<text x="418" y="82" font-size="11.5" fill="#4d5b6a" text-anchor="middle">4</text>
+<text x="492" y="82" font-size="11.5" fill="#4d5b6a" text-anchor="middle">1</text>
+<text x="688" y="82" font-size="11.5" fill="#4d5b6a" text-anchor="middle">3</text>
+<text x="308" y="172" font-size="11.5" fill="#4d5b6a" text-anchor="middle">3</text>
+<text x="578" y="172" font-size="11.5" fill="#4d5b6a" text-anchor="middle">2</text>
+<rect x="110" y="214" width="680" height="420" rx="10" fill="none" stroke="#8a97a5" stroke-dasharray="5 4"/><text x="122" y="233" font-size="12.5" font-weight="600" fill="#4d5b6a">Host: Proxmox VE</text>
+<path d="M320 154V246" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M590 154V246" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="332" y="208" font-size="11.5" fill="#4d5b6a" text-anchor="start">VLAN 110 to 150</text>
+<text x="602" y="208" font-size="11.5" fill="#4d5b6a" text-anchor="start">VLAN 310 to 330</text>
+<rect x="126" y="248" width="316" height="44" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="284.0" y="267.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Bridge vmbr1</text>
+<text x="284.0" y="284.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Host port 1</text>
+<rect x="458" y="248" width="316" height="44" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="616.0" y="267.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Bridge vmbr2</text>
+<text x="616.0" y="284.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Host port 2</text>
+<rect x="146" y="306" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="294.0" y="324.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 110  DMZ-R</text>
+<text x="294.0" y="341.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Bastion</text>
+<path d="M134 292V327H146" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="146" y="356" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="294.0" y="374.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 120  DMZ-F</text>
+<text x="294.0" y="391.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">File gate</text>
+<path d="M134 292V377H146" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="146" y="406" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="294.0" y="424.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 130  DMZ-D</text>
+<text x="294.0" y="441.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">MQTT cache (option)</text>
+<path d="M134 292V427H146" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="146" y="456" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="294.0" y="474.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 140  DMZ-H</text>
+<text x="294.0" y="491.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Historian (option)</text>
+<path d="M134 292V477H146" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="146" y="506" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="294.0" y="524.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 150  DMZ-U</text>
+<text x="294.0" y="541.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Update relay</text>
+<path d="M134 292V527H146" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="478" y="306" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="626.0" y="324.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 310  L3-S</text>
+<text x="626.0" y="341.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Administration, inventory, images, vulnerabilities</text>
+<path d="M466 292V327H478" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="478" y="356" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="626.0" y="374.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 320  L3-D</text>
+<text x="626.0" y="391.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">OT broker and relay (option)</text>
+<path d="M466 292V377H478" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="478" y="406" width="296" height="42" rx="6" fill="#e3f1ec" stroke="#2f7d64"/><text x="626.0" y="424.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">VLAN 330  Logs</text>
+<text x="626.0" y="441.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Log collector (v0.2)</text>
+<path d="M466 292V427H478" fill="none" stroke="#4d5b6a" stroke-width="1.3"/>
+<rect x="126" y="572" width="648" height="44" rx="6" fill="#e7e9f7" stroke="#4a53a0"/><text x="450.0" y="591.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Bridge vmbr0: host management only, no virtual machine</text>
+<text x="450.0" y="608.0" font-size="11.5" text-anchor="middle" fill="#4d5b6a">Host port 3</text>
+<rect x="60" y="670" width="700" height="44" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="410.0" y="697.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">ADM: separate administration switch</text>
+<rect x="776" y="670" width="110" height="44" rx="6" fill="#eef0f2" stroke="#7b8794"/><text x="831.0" y="697.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2733">Admin station</text>
+<path d="M450 616V668" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M774 692H762" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M250 154V188H80V668" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)" stroke-dasharray="3 3"/>
+<path d="M660 154V188H826V640H740V668" fill="none" stroke="#4d5b6a" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)" stroke-dasharray="3 3"/>
+<text x="240" y="172" font-size="11.5" fill="#4d5b6a" text-anchor="middle">5</text>
+<text x="670" y="172" font-size="11.5" fill="#4d5b6a" text-anchor="middle">4</text>
+<text x="14" y="742" font-size="11.5" fill="#4d5b6a" text-anchor="start">Numbers are firewall ports. Each VLAN is one zone. The host has no address on vmbr1 or vmbr2 and never routes.</text>
+<text x="14" y="762" font-size="11.5" fill="#4d5b6a" text-anchor="start">A machine of VLAN 110 reaches VLAN 310 only through the front firewall, then the back firewall.</text>
+<text x="14" y="782" font-size="11.5" fill="#4d5b6a" text-anchor="start">Dashed lines: administration ports of the two firewalls.</text>
+</svg>

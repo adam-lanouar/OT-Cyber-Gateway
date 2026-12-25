@@ -1,0 +1,7 @@
+sector,references,scope_note,status_checked
+Electric power,"NERC CIP-003, 005, 007, 009, 010 and 015",Applies only to registered entities and covered systems. Smaller utilities can use CPG 2.0.,December 2026
+Water and wastewater,SDWA section 1433 (AWIA 2018),"Risk and resilience assessment for community water systems serving more than 3,300 people.",December 2026
+Healthcare facilities,HIPAA Security Rule,"Covers electronic health information, not building controls. The proposed update is not final.",December 2026
+Defense and aerospace suppliers,"NIST SP 800-171, CMMC","Protects controlled unclassified information, which requires FIPS-validated cryptography. CMMC phase 2 was announced as suspended in July 2026; check its current status.",December 2026
+Semiconductor supply chain,"NIST IR 8546 (draft), SEMI E187, E188 and E191",Voluntary profile and equipment specifications.,December 2026
+Other small critical sites,"CISA CPG 2.0, ISA/IEC 62443",Voluntary baseline.,December 2026

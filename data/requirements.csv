@@ -1,0 +1,41 @@
+id,module,requirement,iec_62443_3_3,nerc_cip,release
+R-01,Architecture,"Every flow that is not declared in the conduit list is denied and logged, in both directions.","SR 5.2, SR 7.7",CIP-005-7 R1,v0.1
+R-02,Architecture,"The front and back firewalls are two physical boxes that use different technologies, so that one flaw does not open both.","SR 5.1, SR 5.2",CIP-005-7 R1,v0.1
+R-03,Architecture,Every exchange between Level 4 or above and Level 3 or below stops in the DMZ. The physical one-way link C15 is the only exception.,SR 5.1,CIP-005-7 R1,v0.1
+R-04,Architecture,Losing the gateway cuts remote and IT access but does not stop local control.,"SR 5.2, SR 7.4",-,v0.1
+R-05,Architecture,One operator action isolates OT from IT and external networks (island mode).,SR 5.2,CIP-005-7 R2,v0.1
+R-06,Remote access,Every remote session goes through the bastion. No remote desktop agent runs on an OT machine.,"SR 1.13, SR 5.2",CIP-005-7 R2,v0.1
+R-07,Remote access,"Remote users have a named account, a personal VPN certificate and a second factor at the bastion. Medium sites use FIDO2 security keys.","SR 1.1, SR 1.13",CIP-005-7 R2,v0.1
+R-08,Remote access,"Access is limited to one user and one target, approved for each session, and has an end date.","SR 2.1, SR 2.6","CIP-005-7 R2, CIP-003-9 Att. 1 s. 6",v0.1
+R-09,Remote access,Active vendor sessions are listed and can be cut at once.,SR 2.6,"CIP-005-7 R2, CIP-003-9 Att. 1 s. 6",v0.1
+R-10,Remote access,"RDP, VNC and SSH sessions are recorded, and each recording is hashed and time-stamped. A session without a recording raises an alert.","SR 2.8, SR 3.9",CIP-007-6 R4,v0.1
+R-11,Remote access,The VPN uses IKEv2 with a hybrid key exchange that includes ML-KEM where both ends support it.,"SR 3.1, SR 4.1, SR 4.3",CIP-005-7 R2,v0.1
+R-12,Identity and PKI,"On medium sites, the root certification authority is offline. On small sites, the front firewall's internal authority issues VPN certificates only.","SR 1.8, SR 1.9",-,v0.1
+R-13,Identity and PKI,An expired certificate or an unavailable directory never stops the process. Local break-glass accounts exist and their use raises an alert.,"SR 1.5, SR 7.4",-,v0.1
+R-14,Identity and PKI,"On medium sites, the OT directory is a separate forest with no trust relationship with IT.","SR 1.3, SR 5.1",CIP-007-6 R5,v0.3
+R-15,File gate,"USB mass storage is blocked on OT stations. Approved keyboards, mice and license dongles stay allowed.",SR 2.3,"CIP-010-4 R4, CIP-003-9 Att. 1 s. 5",v0.2
+R-16,File gate,Each incoming file is scanned outside the OT network and stays in quarantine until released.,SR 3.2,"CIP-010-4 R4, CIP-003-9 Att. 1 s. 5",v0.2
+R-17,File gate,Documents are rebuilt in a safe format. Firmware and controller projects are never altered: hash or signature is checked and two people approve.,"SR 3.2, SR 3.4",CIP-010-4 R1,v0.2
+R-18,OT data,The main OT broker is never reachable from IT.,"SR 5.1, SR 5.2",CIP-005-7 R1,v0.2
+R-19,OT data,The control relay publishes only messages that match a declared schema and range.,SR 3.5,-,v0.2
+R-20,OT data,IT identities can only read. No command reaches the process through this path.,"SR 2.1, SR 5.4",-,v0.2
+R-21,OT data,"Each measurement carries its time and quality and is signed by the relay, so a modified cache is detected.","SR 3.1, SR 2.11",-,v0.2
+R-22,OT data,A slow or hostile subscriber cannot exhaust the cache broker.,"SR 7.1, SR 7.2",-,v0.2
+R-23,OT data,"In the high-security profile, export to IT uses a physical one-way link and MQTT to IT is disabled.",SR 5.2,-,v0.3
+R-24,Backup,"Each OT machine is in the inventory with a backup frequency, an owner and a last-restore date.","SR 7.3, SR 7.8","CIP-009-6 R1, CIP-010-4 R1",v0.2
+R-25,Backup,"A backup counts only when its file is deposited, hashed and approved by a second person.","SR 7.3, SR 3.4","CIP-009-6 R1, CIP-010-4 R1",v0.2
+R-26,Backup,"Overdue backups trigger reminders, then escalation.",SR 7.3,CIP-009-6 R1,v0.2
+R-27,Backup,One copy is kept offline and critical restores are tested.,"SR 7.3, SR 7.4",CIP-009-6 R2,v0.2
+R-28,Detection,OT traffic is observed passively. The gateway never scans the existing OT network by default.,SR 6.2,CIP-015-1 R1,v0.3
+R-29,Detection,Behavior alerts are mapped to MITRE ATT&CK for ICS and coverage gaps are published.,SR 6.2,CIP-015-1 R1,v0.3
+R-30,Detection,Threat indicators expire and are blocked at the front firewall only. Inside OT they only raise alerts.,"SR 5.2, SR 6.2","CIP-005-7 R1, CIP-007-6 R3",v0.3
+R-31,Evidence,Each requirement produces dated evidence that can be exported for an assessment.,"SR 2.8, SR 6.1",CIP-007-6 R4,v0.1
+R-32,Evidence,"The gateway is delivered with a configuration baseline, a port list and a software bill of materials.","SR 7.6, SR 7.7, SR 7.8","CIP-010-4 R1, CIP-007-6 R1",v0.1
+R-33,Deployment,"The gateway is installed from a signed release that is verified first. A second run changes nothing, and no secret is stored in the repository.","SR 3.4, SR 7.6",CIP-010-4 R1,v0.1
+R-34,Updates,"Gateway servers reach the Internet only through the update relay, for allow-listed domains. Existing machines of Levels 0 to 3 never use it.","SR 5.2, SR 7.7",CIP-007-6 R2,v0.1
+R-35,Updates,Agents check the gateway servers for known vulnerabilities. No network scan targets the existing OT network.,-,CIP-010-4 R3,v0.2
+R-36,Updates,"Packages, malware signatures and container images are verified by signature or hash before use.",SR 3.4,CIP-010-4 R1,v0.1
+R-37,Architecture,Remote sessions end at Level 3 or Level 2. No conduit of the gateway gives a session to a controller or reaches a safety system.,"SR 5.1, SR 5.2",CIP-005-7 R1,v0.1
+R-38,Architecture,The rules of the back firewall are changed only from its dedicated administration port. The gateway portal can only open or close a session rule that is already declared.,"SR 2.1, SR 5.2",CIP-005-7 R1,v0.1
+R-39,Infrastructure,"Each zone has its own VLAN. No virtual machine is connected to two zones, and the host never routes between them.",SR 5.1,CIP-005-7 R1,v0.1
+R-40,Infrastructure,"The host, its remote management card and both firewalls are administered only from a dedicated network that has no permanent route to the other zones.","SR 5.1, SR 5.2",CIP-005-7 R1,v0.1
